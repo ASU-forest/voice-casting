@@ -1,0 +1,1150 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>館員天團徵聲優｜滿州國中圖書館</title>
+<meta name="claude:search" content="滿州國中圖書館「館員天團徵聲優」活動網頁：認識四位毛茸茸的館員角色、看館長的宣傳影片、進入每位館員的舞台一句一句練習試音台詞，最後用表單上傳錄音。色彩繽紛的招募海報風格，像校園徵選活動頁或配音甄選公告。" />
+<meta name="description" content="滿州國中圖書館「館員天團徵聲優」：學生、老師、小志工都可以參加，12/25（五）前上傳錄音。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#1d2a52;
+    --pink:#ff4f7b;
+    --pink-deep:#e8325f;
+    --orange:#ff8a3d;
+    --yellow:#ffd23f;
+    --cream:#fff8ec;
+    --teal:#2e8fa3;
+    --green:#5da244;
+    --card:#ffffff;
+    --shadow:0 6px 0 rgba(29,42,82,.9);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1100px 620px at 85% -5%, rgba(255,210,63,.85), rgba(255,210,63,0) 60%),
+      radial-gradient(900px 700px at -10% 22%, rgba(255,79,123,.55), rgba(255,79,123,0) 62%),
+      linear-gradient(165deg,#ffb03a 0%,#ff7a59 34%,#ff4f7b 68%,#f23d8e 100%);
+    padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;padding:34px 0 8px;text-align:center;overflow:hidden}
+  /* 五顏六色的光芒線：從館長身後向外放射，慢慢轉動 */
+  .hero::before{
+    content:"";position:absolute;left:50%;top:40%;z-index:0;pointer-events:none;
+    width:min(1750px,230vw);aspect-ratio:1;border-radius:50%;
+    transform:translate(-50%,-50%);
+    background:repeating-conic-gradient(from -8deg at 50% 50%,
+      rgba(255,210,63,.50) 0deg 5deg, transparent 5deg 10deg,
+      rgba(46,201,223,.42) 10deg 15deg, transparent 15deg 20deg,
+      rgba(120,220,90,.42) 20deg 25deg, transparent 25deg 30deg,
+      rgba(255,255,255,.34) 30deg 35deg, transparent 35deg 40deg,
+      rgba(150,110,255,.42) 40deg 45deg, transparent 45deg 50deg,
+      rgba(255,79,160,.44) 50deg 55deg, transparent 55deg 60deg);
+    -webkit-mask-image:radial-gradient(circle at 50% 50%, #000 0%, rgba(0,0,0,.85) 46%, transparent 72%);
+            mask-image:radial-gradient(circle at 50% 50%, #000 0%, rgba(0,0,0,.85) 46%, transparent 72%);
+    animation:heroRays 90s linear infinite;
+  }
+  @keyframes heroRays{to{transform:translate(-50%,-50%) rotate(360deg)}}
+  /* 彩色紙花圓點，灑在畫面邊緣 */
+  .hero::after{
+    content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+    background-image:
+      radial-gradient(circle at 5% 10%, #2ec9df 0 7px, transparent 8px),
+      radial-gradient(circle at 12% 30%, #ffd23f 0 6px, transparent 7px),
+      radial-gradient(circle at 4% 52%, #78dc5a 0 8px, transparent 9px),
+      radial-gradient(circle at 10% 74%, #966eff 0 6px, transparent 7px),
+      radial-gradient(circle at 6% 92%, #ffffff 0 5px, transparent 6px),
+      radial-gradient(circle at 95% 12%, #ffd23f 0 8px, transparent 9px),
+      radial-gradient(circle at 88% 32%, #78dc5a 0 6px, transparent 7px),
+      radial-gradient(circle at 96% 54%, #2ec9df 0 7px, transparent 8px),
+      radial-gradient(circle at 90% 76%, #ffffff 0 6px, transparent 7px),
+      radial-gradient(circle at 94% 93%, #966eff 0 7px, transparent 8px),
+      radial-gradient(circle at 22% 6%, #ffffff 0 5px, transparent 6px),
+      radial-gradient(circle at 78% 5%, #78dc5a 0 5px, transparent 6px),
+      radial-gradient(circle at 18% 96%, #2ec9df 0 6px, transparent 7px),
+      radial-gradient(circle at 82% 97%, #ffd23f 0 6px, transparent 7px);
+  }
+  .hero>*{position:relative;z-index:1}
+  .badge{
+    display:inline-block;color:#fff;font-weight:900;
+    background:linear-gradient(90deg,#1f7d92,#7c5cff 55%,#e8325f);
+    padding:8px 18px;border-radius:999px;font-size:15px;letter-spacing:.14em;
+    transform:rotate(-2deg);box-shadow:0 4px 0 rgba(0,0,0,.25);
+  }
+  h1{
+    margin:18px 0 6px;font-weight:900;line-height:1.12;
+    font-size:clamp(38px,9.5vw,76px);color:#fff;
+    text-shadow:0 4px 0 rgba(29,42,82,.9),0 10px 26px rgba(160,20,70,.45);
+  }
+  h1 .hl{color:var(--yellow)}
+  .lede{
+    position:relative;z-index:2;
+    margin:10px auto 0;max-width:640px;color:#fff;font-weight:700;
+    font-size:clamp(17px,4.4vw,22px);line-height:1.65;
+    text-shadow:0 2px 10px rgba(160,20,70,.5);
+  }
+  .hero-stage{position:relative;max-width:760px;margin:6px auto 0;padding-top:20px}
+  .burst{
+    position:absolute;inset:50% auto auto 50%;width:min(520px,100%);aspect-ratio:1;
+    transform:translate(-50%,-52%);z-index:0;opacity:1;
+    animation:spin 60s linear infinite;
+  }
+  @keyframes spin{to{transform:translate(-50%,-52%) rotate(360deg)}}
+  @media (prefers-reduced-motion:reduce){.burst,.hero::before{animation:none} html{scroll-behavior:auto}}
+  .owl{
+    position:relative;z-index:1;width:min(300px,62vw);margin:6px auto 0;
+    filter:drop-shadow(0 14px 18px rgba(120,10,50,.35));
+  }
+  .host-tag{
+    position:relative;z-index:2;display:inline-block;margin-top:-8px;
+    background:var(--cream);border:3px solid var(--ink);border-radius:16px;
+    padding:10px 20px;font-weight:900;font-size:clamp(16px,4.2vw,20px);
+    box-shadow:var(--shadow);transform:rotate(-1.2deg);line-height:1.5;
+  }
+  .host-tag b{color:var(--pink-deep)}
+  .crew{
+    position:relative;z-index:1;display:flex;justify-content:center;align-items:flex-end;
+    gap:clamp(2px,2vw,18px);margin:22px auto 0;max-width:820px;
+  }
+  .crew figure{margin:0;flex:1 1 0;min-width:0}
+  .crew img{width:100%;height:clamp(110px,26vw,210px);object-fit:contain;filter:drop-shadow(0 8px 10px rgba(120,10,50,.3))}
+  .crew figcaption{
+    margin-top:6px;display:inline-block;background:#fff;border:2.5px solid var(--ink);
+    border-radius:999px;padding:3px 9px;font-weight:900;font-size:clamp(12px,3.4vw,16px);
+    box-shadow:0 3px 0 rgba(29,42,82,.9);white-space:nowrap;
+  }
+  .crew figure:nth-child(odd) figcaption{transform:rotate(-2deg)}
+  .crew figure:nth-child(even) figcaption{transform:rotate(2deg)}
+
+  .who-line{
+    color:#fff;font-weight:900;font-size:clamp(19px,5.2vw,25px);line-height:1.6;
+    margin:32px auto 0;max-width:680px;text-shadow:0 2px 10px rgba(160,20,70,.55);
+  }
+  .who-line b{color:var(--yellow)}
+
+  .cta-row{display:flex;justify-content:center;margin:26px 0 6px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;min-height:64px;
+    padding:16px 42px;border-radius:999px;border:3.5px solid var(--ink);
+    font-weight:900;font-size:clamp(20px,5.6vw,24px);text-decoration:none;
+    box-shadow:0 6px 0 rgba(29,42,82,.95);transition:transform .12s ease,box-shadow .12s ease;
+  }
+  .btn:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(29,42,82,.95)}
+  .btn-main{background:var(--yellow);color:var(--ink)}
+  .deadline{
+    margin:20px 0 0;color:#fff;font-weight:900;letter-spacing:.02em;
+    font-size:clamp(18px,5vw,22px);text-shadow:0 2px 10px rgba(160,20,70,.55);
+  }
+  .deadline b{color:var(--yellow)}
+  .countdown{color:#fff;font-weight:700;margin:12px 0 0;font-size:16px;text-shadow:0 2px 8px rgba(160,20,70,.55)}
+  .countdown b{font-size:20px}
+
+  /* ---------- sections ---------- */
+  section{padding:44px 0 6px}
+  .sec-title{
+    text-align:center;color:#fff;font-weight:900;margin:0 0 8px;
+    font-size:clamp(28px,7vw,42px);line-height:1.25;
+    text-shadow:0 3px 0 rgba(29,42,82,.9),0 8px 20px rgba(160,20,70,.4);
+  }
+  .sec-sub{text-align:center;color:#fff;font-weight:700;margin:0 auto 26px;max-width:620px;line-height:1.7;font-size:16.5px;text-shadow:0 2px 8px rgba(160,20,70,.5)}
+
+  /* video */
+  .video-box{max-width:400px;margin:0 auto;text-align:center}
+  .video-frame{
+    position:relative;border:4px solid var(--ink);border-radius:28px;overflow:hidden;
+    box-shadow:0 10px 0 rgba(29,42,82,.9);background:#1d2a52;line-height:0;
+  }
+  .video-frame video{width:100%;aspect-ratio:9/16;display:block;background:#1d2a52}
+  .video-box figcaption{
+    color:#fff;font-weight:700;margin-top:16px;line-height:1.75;font-size:16px;
+    text-shadow:0 2px 8px rgba(160,20,70,.5);
+  }
+  .video-box figcaption b{color:var(--yellow)}
+  figure.video-box{margin:0 auto}
+
+  .cards{display:grid;grid-template-columns:1fr;gap:20px}
+  @media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+  .card{
+    background:var(--card);border:3.5px solid var(--ink);border-radius:26px;
+    box-shadow:0 8px 0 rgba(29,42,82,.9);padding:22px 22px 20px;position:relative;
+    text-align:left;width:100%;font:inherit;color:inherit;
+    transition:transform .15s ease;
+  }
+  .card:nth-child(odd){transform:rotate(-.6deg)}
+  .card:nth-child(even){transform:rotate(.6deg)}
+  .card:hover{transform:rotate(0) translateY(-3px)}
+  .card .pic{
+    border-radius:18px;padding:14px 10px 4px;margin-bottom:14px;
+    display:flex;justify-content:center;
+  }
+  .card .pic img{height:190px;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(29,42,82,.22))}
+  .c-deer .pic{background:linear-gradient(160deg,#ffe3b3,#ffc98a)}
+  .c-crab .pic{background:linear-gradient(160deg,#ffd3e2,#ffabc9)}
+  .c-abuo .pic{background:linear-gradient(160deg,#cdeffb,#9fdcf5)}
+  .c-chacha .pic{background:linear-gradient(160deg,#dcf3c8,#b5e39a)}
+  /* fixed character cutouts keep a margin from every container edge */
+  .crew img[src$="-fixed.png"],.c-deer .pic img,.c-abuo .pic img,.c-chacha .pic img,
+  .tab-deer img,.tab-abuo img,.tab-chacha img,
+  .stage-actor img.anim-deer,.stage-actor img.anim-abuo,
+  .stage-actor img.anim-chacha{padding:6px}
+  .card h3{margin:0;font-size:26px;font-weight:900}
+  .role{
+    display:inline-block;margin:8px 0 10px;color:#fff;font-weight:900;font-size:14.5px;
+    padding:4px 14px;border-radius:999px;border:2.5px solid var(--ink);
+  }
+  .c-deer .role{background:#e07b24}.c-crab .role{background:var(--pink-deep)}
+  .c-abuo .role{background:var(--teal)}.c-chacha .role{background:var(--green)}
+  .card p{margin:0;line-height:1.75;font-size:16.5px;font-weight:500}
+  .pick{
+    margin-top:16px;display:inline-flex;align-items:center;gap:8px;min-height:44px;
+    border:3px solid var(--ink);border-radius:999px;padding:8px 20px;cursor:pointer;
+    font-weight:900;font-size:16px;background:var(--cream);font-family:inherit;color:inherit;
+  }
+  .card.picked{outline:5px solid var(--yellow);outline-offset:2px}
+  .card.picked .pick{background:var(--yellow)}
+  .pick-summary{
+    margin:24px auto 0;max-width:680px;text-align:center;background:var(--ink);color:#fff;
+    border-radius:20px;padding:16px 22px;font-weight:700;line-height:1.7;font-size:16.5px;
+    box-shadow:0 6px 0 rgba(0,0,0,.28);
+  }
+  .pick-summary b{color:var(--yellow)}
+  .script-link{
+    margin:16px 0 0 10px;display:inline-flex;align-items:center;min-height:44px;
+    font-weight:900;font-size:16px;color:var(--pink-deep);
+    text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2.5px;
+  }
+
+  /* script entry: pick a character, enter their space */
+  .script-tabs{
+    display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:920px;margin:0 auto;
+  }
+  @media(min-width:760px){.script-tabs{grid-template-columns:repeat(4,1fr)}}
+  .script-tab{
+    border:3.5px solid var(--ink);border-radius:26px;cursor:pointer;
+    box-shadow:0 7px 0 rgba(29,42,82,.9);padding:16px 10px 18px;
+    font-family:inherit;color:inherit;font-weight:900;line-height:1.35;
+    transition:transform .12s ease;text-align:center;
+  }
+  .script-tab:hover{transform:translateY(-4px) rotate(-.8deg)}
+  .script-tab:active{transform:translateY(2px);box-shadow:0 3px 0 rgba(29,42,82,.9)}
+  .script-tab img{height:118px;width:100%;object-fit:contain;margin:0 auto 8px;filter:drop-shadow(0 8px 10px rgba(29,42,82,.25))}
+  .script-tab .tab-name{display:block;font-size:19px}
+  .script-tab .tab-role{display:block;font-size:14px;font-weight:700;color:#46507a;margin:3px 0 12px}
+  .script-tab .tab-enter{
+    display:inline-block;background:var(--ink);color:#fff;font-size:15px;
+    padding:8px 14px;border-radius:999px;white-space:nowrap;
+  }
+  .tab-deer{background:linear-gradient(165deg,#fff3d6,#ffc98a)}
+  .tab-crab{background:linear-gradient(165deg,#ffe4ee,#ffabc9)}
+  .tab-abuo{background:linear-gradient(165deg,#e2f6ff,#9fdcf5)}
+  .tab-chacha{background:linear-gradient(165deg,#eef9dd,#b5e39a)}
+  .script-tab:focus-visible,.pick:focus-visible,.script-link:focus-visible,
+  .stage-exit:focus-visible,.stage-btn:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
+  .script-note{
+    max-width:720px;margin:24px auto 0;text-align:center;color:#fff;font-weight:700;
+    line-height:1.8;font-size:16.5px;text-shadow:0 2px 8px rgba(160,20,70,.5);
+  }
+  .script-note b{color:var(--yellow)}
+
+  /* ---------- immersive stage overlay ---------- */
+  .stage-overlay{
+    position:fixed;inset:0;z-index:100;overflow-y:auto;-webkit-overflow-scrolling:touch;
+    background:
+      radial-gradient(900px 520px at 85% -5%, rgba(255,210,63,.5), rgba(255,210,63,0) 60%),
+      linear-gradient(170deg,#2b3a6e 0%,#1d2a52 55%,#16203f 100%);
+  }
+  .stage-overlay[hidden]{display:none}
+  .stage-inner{
+    max-width:880px;margin:0 auto;
+    padding:14px 16px calc(30px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  }
+  .stage-topbar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .stage-exit{
+    flex:0 0 auto;min-height:48px;padding:10px 20px;border-radius:999px;cursor:pointer;
+    background:#fff;border:3px solid var(--ink);box-shadow:0 4px 0 rgba(0,0,0,.4);
+    font-family:inherit;font-weight:900;font-size:16px;color:var(--ink);
+  }
+  .stage-exit:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.4)}
+  .stage-progress{text-align:center;color:#fff}
+  .stage-dots{display:flex;gap:8px;justify-content:center;margin-bottom:5px}
+  .stage-dots span{
+    width:15px;height:15px;border-radius:50%;border:2.5px solid #fff;background:transparent;
+    transition:background .25s ease,transform .25s ease;
+  }
+  .stage-dots span.on{background:var(--yellow);transform:scale(1.18)}
+  .stage-progress-text{font-weight:900;font-size:15.5px;letter-spacing:.04em}
+  .stage-top-spacer{flex:0 0 auto;width:118px}
+  @media(max-width:520px){.stage-top-spacer{width:0}}
+  .stage-head{text-align:center;margin:12px 0 2px}
+  .stage-scene-no{
+    display:inline-block;background:var(--yellow);color:var(--ink);font-weight:900;
+    font-size:15px;padding:5px 18px;border-radius:999px;border:3px solid var(--ink);
+    transform:rotate(-1.5deg);box-shadow:0 4px 0 rgba(0,0,0,.35);
+  }
+  .stage-head h3{
+    margin:12px 0 0;color:#fff;font-weight:900;line-height:1.35;
+    font-size:clamp(24px,6.4vw,36px);text-shadow:0 3px 0 rgba(0,0,0,.35);
+  }
+  .stage-emotion{
+    margin:6px auto 12px;text-align:center;color:#ffe9a8;font-weight:700;
+    font-size:clamp(15.5px,4.2vw,18px);line-height:1.65;max-width:620px;
+  }
+  .stage-visual{
+    position:relative;overflow:hidden;border:4px solid var(--ink);border-radius:30px;
+    box-shadow:0 10px 0 rgba(0,0,0,.4);
+    height:min(39vh,460px);min-height:276px;
+    background:linear-gradient(165deg,var(--g1,#ffe9b8),var(--g2,#ffb35c));
+  }
+  .stage-visual::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none}
+  .stage-visual::after{
+    content:"";position:absolute;left:0;right:0;bottom:0;height:17%;z-index:0;
+    background:rgba(29,42,82,.16);border-top:4px dashed rgba(255,255,255,.55);
+    pointer-events:none;
+  }
+  /* scene backgrounds */
+  .bg-deer-1{--g1:#bde7fb;--g2:#ffe9b8;background:
+    radial-gradient(120px 120px at 84% 16%, #ffd23f 0 55%, rgba(255,210,63,0) 72%),
+    linear-gradient(165deg,#8fd4f2 0%,#cdeffb 45%,#ffe9b8 100%)}
+  .bg-deer-2{--g1:#ffe3b3;--g2:#ff9e64}
+  .bg-deer-2::before{opacity:.5;background:
+    repeating-linear-gradient(90deg,#c96f3b 0 24px,#e8a15c 24px 48px,#a8542f 48px 72px,#7fb069 72px 96px,#d98a4a 96px 120px);
+    background-size:120px 34%;background-repeat:repeat-x;background-position:0 9%}
+  .bg-deer-3{--g1:#f2ddba;--g2:#d99a5c}
+  .bg-deer-3::before{opacity:.65;background:
+    repeating-linear-gradient(0deg,transparent 0 52px,rgba(110,62,28,.6) 52px 59px,transparent 59px 112px);
+    background-size:100% 112px;background-position:0 6%}
+  .bg-crab-1{--g1:#ffd9e6;--g2:#ff8fb3}
+  .bg-crab-1::after{height:29%;background:linear-gradient(180deg,#c97e46,#a85f2e);border-top:5px solid #8a4d22}
+  .bg-crab-2{--g1:#ffe9f2;--g2:#ffabc9}
+  .bg-crab-2::before{background:
+    linear-gradient(#ffe66d,#ffe66d),linear-gradient(#b5e39a,#b5e39a),
+    linear-gradient(#9fdcf5,#9fdcf5),linear-gradient(#ffc7d9,#ffc7d9);
+    background-size:64px 64px,56px 56px,60px 60px,52px 52px;
+    background-position:5% 12%,88% 8%,90% 62%,4% 64%;background-repeat:no-repeat;opacity:.85}
+  .bg-crab-3{--g1:#ffd3e2;--g2:#f2739c}
+  .bg-crab-3::before{opacity:.4;background:
+    repeating-linear-gradient(0deg,rgba(255,255,255,.9) 0 3px,transparent 3px 26px);
+    background-size:34% 60%;background-position:4% 30%;background-repeat:no-repeat}
+  .bg-abuo-1{--g1:#ffe9b8;--g2:#6fc7e8;background:
+    radial-gradient(130px 130px at 12% 14%, #ffd23f 0 55%, rgba(255,210,63,0) 72%),
+    linear-gradient(165deg,#ffe9b8 0%,#bde7fb 55%,#6fc7e8 100%)}
+  .bg-abuo-2{--g1:#bde7fb;--g2:#4fb3dd}
+  .bg-abuo-3{--g1:#2e6b7a;--g2:#173f52;background:
+    radial-gradient(340px 300px at 50% 58%, rgba(255,240,190,.85), rgba(255,240,190,0) 68%),
+    linear-gradient(170deg,#2e6b7a,#122f42)}
+  .bg-chacha-1{--g1:#e6f6d8;--g2:#93d977}
+  .bg-chacha-2{--g1:#dcf3c8;--g2:#6fbf73}
+  .bg-chacha-2::after{height:27%;background:linear-gradient(180deg,#2e8fa3,#1f6b7c);border-top:6px solid #fff3cd}
+  .bg-chacha-3{--g1:#cdeed3;--g2:#5da244}
+  .bg-chacha-3::before{opacity:.45;background:
+    repeating-linear-gradient(90deg,#e07b24 0 22px,#2e8fa3 22px 44px,#e8325f 44px 66px,#5da244 66px 88px);
+    background-size:88px 30%;background-repeat:repeat-x;background-position:0 10%;
+    transform:rotate(-2deg) scale(1.06)}
+  .bg-start-deer{--g1:#ffe9b8;--g2:#ffb35c}
+  .bg-start-crab{--g1:#ffd9e6;--g2:#ff8fb3}
+  .bg-start-abuo{--g1:#cdeffb;--g2:#6fc7e8}
+  .bg-start-chacha{--g1:#dcf3c8;--g2:#93d977}
+  .bg-finish{background:
+    radial-gradient(360px 300px at 50% 40%, rgba(255,210,63,.75), rgba(255,210,63,0) 70%),
+    linear-gradient(165deg,#ffb03a,#ff4f7b)}
+  .stage-deco{position:absolute;inset:0;z-index:1;pointer-events:none}
+  .stage-deco span{
+    position:absolute;line-height:1;filter:drop-shadow(0 5px 0 rgba(29,42,82,.18));
+    animation:decoFloat 3.4s ease-in-out infinite;
+  }
+  .deco-a{left:4%;top:17%;font-size:clamp(52px,13vw,84px);transform:rotate(-8deg)}
+  .deco-b{right:4%;top:10%;font-size:clamp(46px,11vw,72px);transform:rotate(9deg);animation-delay:.7s}
+  .deco-c{left:6%;bottom:9%;font-size:clamp(40px,10vw,62px);transform:rotate(6deg);animation-delay:1.2s}
+  .deco-d{right:6%;bottom:11%;font-size:clamp(40px,10vw,62px);transform:rotate(-7deg);animation-delay:.4s}
+  .deco-wind{
+    left:-12%;font-size:clamp(34px,8vw,52px);color:rgba(255,255,255,.9);
+    animation:windBlow 2.6s linear infinite;
+  }
+  .wind-1{top:16%}.wind-2{top:38%;animation-delay:.8s}.wind-3{top:60%;animation-delay:1.5s}
+  @keyframes decoFloat{0%,100%{margin-top:0}50%{margin-top:-9px}}
+  @keyframes windBlow{0%{left:-14%;opacity:0}18%{opacity:1}82%{opacity:1}100%{left:104%;opacity:0}}
+  .stage-name-tag{
+    position:absolute;z-index:3;left:14px;top:14px;background:#fff;border:3px solid var(--ink);
+    border-radius:999px;padding:5px 13px;font-weight:900;font-size:15px;
+    box-shadow:0 4px 0 rgba(29,42,82,.85);transform:rotate(-2deg);
+  }
+  .stage-actor{
+    position:absolute;z-index:2;left:50%;bottom:2%;height:92%;
+    transform:translateX(-50%);display:flex;align-items:flex-end;justify-content:center;
+    animation:actorIn .55s cubic-bezier(.2,1.4,.4,1) both;
+  }
+  @keyframes actorIn{from{opacity:0;transform:translateX(-50%) translateY(46px) scale(.92)}
+                     to{opacity:1;transform:translateX(-50%) translateY(0) scale(1)}}
+  .stage-actor img{
+    height:100%;width:auto;max-width:78vw;object-fit:contain;
+    filter:drop-shadow(0 14px 14px rgba(29,42,82,.3));transform-origin:50% 100%;
+  }
+  .bg-abuo-3 .stage-actor{height:101%}
+  /* character motions (original artwork, CSS only) */
+  .anim-deer{animation:deerHop 1.55s ease-in-out infinite}
+  @keyframes deerHop{
+    0%,100%{transform:translateY(0) rotate(-2deg)}
+    30%{transform:translateY(-30px) rotate(2.5deg)}
+    52%{transform:translateY(0) scaleY(.96)}
+    74%{transform:translateY(-15px) rotate(-1deg)}
+  }
+  .anim-crab{animation:crabSlide 2.1s ease-in-out infinite alternate}
+  @keyframes crabSlide{
+    from{transform:translateX(-38px) rotate(-2deg)}
+    to{transform:translateX(38px) rotate(2deg)}
+  }
+  .anim-abuo{animation:abuoWind 1.45s ease-in-out infinite}
+  @keyframes abuoWind{
+    0%,100%{transform:translateY(0) rotate(-6deg)}
+    35%{transform:translateY(-20px) rotate(5deg)}
+    62%{transform:translateY(0) rotate(7deg)}
+    82%{transform:translateY(-10px) rotate(-3deg)}
+  }
+  .anim-chacha{animation:chachaSway 2.7s ease-in-out infinite}
+  @keyframes chachaSway{
+    0%,100%{transform:translateY(0) rotate(-3deg)}
+    50%{transform:translateY(-7px) rotate(3deg)}
+  }
+  .anim-celebrate{animation:celebrate .9s ease-in-out infinite}
+  @keyframes celebrate{
+    0%,100%{transform:translateY(0) rotate(-3deg)}
+    40%{transform:translateY(-34px) rotate(3deg)}
+    65%{transform:translateY(0) scaleY(.95)}
+  }
+  .stage-body{margin-top:16px}
+  .stage-line{
+    position:relative;background:#fff;border:4px solid var(--ink);border-radius:26px;
+    box-shadow:0 8px 0 rgba(0,0,0,.4);padding:18px 22px 20px;min-height:108px;
+    font-weight:900;line-height:1.72;font-size:clamp(23px,6.2vw,32px);text-align:center;
+  }
+  .stage-line::before{
+    content:"";position:absolute;left:50%;top:-17px;width:26px;height:26px;background:#fff;
+    border-left:4px solid var(--ink);border-top:4px solid var(--ink);
+    transform:translateX(-50%) rotate(45deg);border-top-left-radius:6px;
+  }
+  .stage-line .ch{opacity:0;animation:chIn .55s ease forwards}
+  @keyframes chIn{from{opacity:0}to{opacity:1}}
+  .stage-card{
+    background:var(--cream);border:4px solid var(--ink);border-radius:26px;
+    box-shadow:0 8px 0 rgba(0,0,0,.4);padding:24px 24px 26px;text-align:center;
+  }
+  .stage-card h4{margin:0 0 12px;font-size:clamp(21px,5.6vw,26px);font-weight:900}
+  .stage-card p{margin:0 auto;line-height:1.85;font-size:17px;font-weight:600;max-width:600px}
+  .stage-card .intro-line{
+    display:block;margin:14px auto;padding:16px 18px;background:#fff;
+    border:3px dashed var(--pink-deep);border-radius:18px;
+    font-weight:900;font-size:clamp(19px,5.4vw,24px);line-height:1.7;
+  }
+  .stage-card .intro-line b{color:var(--pink-deep)}
+  .stage-card ul{
+    margin:6px auto 20px;padding:0;list-style:none;max-width:480px;text-align:left;
+    display:grid;gap:9px;font-weight:700;font-size:16.5px;line-height:1.65;
+  }
+  .stage-card li{padding-left:32px;position:relative}
+  .stage-card li::before{content:"✓";position:absolute;left:2px;color:var(--pink-deep);font-weight:900}
+  .stage-card .account-note{margin-top:16px;font-size:16px}
+  .stage-card .account-note b{color:var(--pink-deep)}
+  .stage-controls{display:flex;gap:14px;margin-top:16px}
+  .stage-btn{
+    min-height:66px;border-radius:999px;border:3.5px solid var(--ink);cursor:pointer;
+    font-family:inherit;font-weight:900;font-size:clamp(17px,4.6vw,22px);
+    box-shadow:0 6px 0 rgba(0,0,0,.45);transition:transform .12s ease,box-shadow .12s ease;
+    padding:14px 18px;white-space:nowrap;
+  }
+  .stage-btn:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.45)}
+  .stage-btn-prev{background:#fff;color:var(--ink);flex:0 1 auto;font-size:17px}
+  .stage-btn-next{background:var(--yellow);color:var(--ink);flex:1 1 auto}
+  .stage-btn[disabled]{opacity:.38;cursor:default;transform:none}
+  .stage-btn[hidden]{display:none}
+  @media (prefers-reduced-motion:reduce){
+    .stage-actor,.stage-actor img,.stage-deco span{animation:none}
+    .stage-line .ch{opacity:1;animation:none}
+  }
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:1fr;gap:18px;max-width:820px;margin:0 auto}
+  @media(min-width:760px){.steps{grid-template-columns:1fr 1fr}}
+  .step{
+    background:var(--cream);border:3.5px solid var(--ink);border-radius:24px;
+    box-shadow:0 7px 0 rgba(29,42,82,.9);padding:22px;display:flex;gap:16px;align-items:flex-start;
+  }
+  .step .num{
+    flex:0 0 auto;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;
+    background:var(--pink);color:#fff;font-weight:900;font-size:26px;
+    border:3px solid var(--ink);box-shadow:0 4px 0 rgba(29,42,82,.9);
+  }
+  .step:nth-child(2) .num{background:var(--orange)}
+  .step:nth-child(3) .num{background:var(--teal)}
+  .step:nth-child(4) .num{background:var(--green)}
+  .step h3{margin:2px 0 6px;font-size:20px;font-weight:900}
+  .step p{margin:0;line-height:1.75;font-size:16px;font-weight:500}
+  .step .when{color:var(--pink-deep);font-weight:900}
+
+  /* tips */
+  .tips{display:grid;grid-template-columns:1fr;gap:16px;max-width:900px;margin:0 auto}
+  @media(min-width:700px){.tips{grid-template-columns:repeat(3,1fr)}}
+  .tip{
+    background:#fff;border:3.5px solid var(--ink);border-radius:22px;
+    box-shadow:0 7px 0 rgba(29,42,82,.9);padding:20px;text-align:center;
+  }
+  .tip .ico{font-size:34px;line-height:1}
+  .tip h3{margin:10px 0 6px;font-size:18.5px;font-weight:900}
+  .tip p{margin:0;line-height:1.7;font-size:15.5px;font-weight:500}
+  .encourage{
+    text-align:center;color:#fff;font-weight:900;margin:26px auto 0;max-width:640px;
+    font-size:clamp(17px,4.6vw,21px);line-height:1.7;text-shadow:0 2px 10px rgba(160,20,70,.55);
+  }
+
+  /* upload */
+  .upload{
+    max-width:760px;margin:0 auto;background:var(--cream);
+    border:4px solid var(--ink);border-radius:30px;box-shadow:0 10px 0 rgba(29,42,82,.9);
+    padding:32px 24px 28px;text-align:center;
+  }
+  .upload h2{margin:0 0 10px;font-size:clamp(26px,6.5vw,36px);font-weight:900}
+  .upload p{margin:0 auto 18px;line-height:1.8;font-size:16.5px;font-weight:500;max-width:560px}
+  .btn-upload{
+    display:inline-flex;align-items:center;gap:12px;min-height:68px;
+    background:var(--pink-deep);color:#fff;text-decoration:none;
+    font-weight:900;font-size:clamp(21px,6vw,27px);
+    padding:16px 40px;border-radius:999px;border:4px solid var(--ink);
+    box-shadow:0 8px 0 rgba(29,42,82,.95);transition:transform .12s ease,box-shadow .12s ease;
+  }
+  .btn-upload:active{transform:translateY(5px);box-shadow:0 3px 0 rgba(29,42,82,.95)}
+  .account-warn{
+    margin:20px auto 0;max-width:560px;background:#fff3cd;border:3px dashed #d99a00;
+    border-radius:16px;padding:13px 18px;font-weight:700;line-height:1.7;font-size:16px;
+  }
+  .account-warn b{color:#9a6a00}
+  .upload .alt{margin:18px auto 0;font-size:15.5px}
+  .dates{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:24px;
+  }
+  .dates div{
+    background:#fff;border:3px solid var(--ink);border-radius:16px;
+    padding:10px 20px;font-weight:900;font-size:16px;box-shadow:0 4px 0 rgba(29,42,82,.9);
+  }
+  .dates b{color:var(--pink-deep)}
+
+  /* faq */
+  .faq{max-width:760px;margin:0 auto;display:grid;gap:14px}
+  details{
+    background:#fff;border:3.5px solid var(--ink);border-radius:20px;
+    box-shadow:0 6px 0 rgba(29,42,82,.9);overflow:hidden;
+  }
+  summary{
+    list-style:none;padding:18px 22px;font-weight:900;font-size:17.5px;
+    display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:56px;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"＋";font-size:22px;color:var(--pink-deep);flex:0 0 auto}
+  details[open] summary::after{content:"－"}
+  details .a{padding:0 22px 20px;line-height:1.8;font-size:16px;font-weight:500}
+
+  /* poster */
+  .poster-box{max-width:520px;margin:0 auto;text-align:center}
+  .poster-box a{display:block;border:4px solid var(--ink);border-radius:22px;overflow:hidden;box-shadow:0 10px 0 rgba(29,42,82,.9);background:#fff}
+  .poster-box figcaption{color:#fff;font-weight:700;margin-top:14px;font-size:15px;text-shadow:0 2px 8px rgba(160,20,70,.5)}
+  figure.poster-box{margin:0 auto}
+
+  footer{
+    text-align:center;color:#fff;font-weight:700;padding:48px 18px 10px;line-height:1.8;
+    text-shadow:0 2px 8px rgba(160,20,70,.5);font-size:15.5px;
+  }
+  footer .big{font-weight:900;font-size:19px}
+
+  /* sticky bottom bar */
+  .sticky-bar{
+    position:fixed;left:0;right:0;bottom:0;z-index:50;
+    padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    background:rgba(29,42,82,.92);backdrop-filter:blur(8px);
+    display:flex;align-items:center;gap:12px;justify-content:center;
+  }
+  .sticky-bar .txt{color:#fff;font-weight:900;font-size:15px;line-height:1.35}
+  .sticky-bar .txt small{display:block;font-weight:700;color:var(--yellow);font-size:13px}
+  .sticky-bar a{
+    flex:0 0 auto;display:inline-flex;align-items:center;min-height:52px;
+    background:var(--yellow);color:var(--ink);text-decoration:none;font-weight:900;
+    font-size:18px;padding:12px 26px;border-radius:999px;border:3px solid #fff;
+  }
+  @media(max-width:420px){.sticky-bar .txt{display:none}}
+</style>
+</head>
+<body>
+
+<header class="hero wrap">
+  <span class="badge">滿州國中圖書館</span>
+  <h1>圖書館出大事了！<br /><span class="hl">館員天團徵聲優！</span></h1>
+  <p class="lede">館員天團要拍節目，可是……大家都不會講話！<br />四位館員的聲音，等你來配。</p>
+
+  <div class="hero-stage">
+    <svg class="burst" viewBox="0 0 200 200" aria-hidden="true">
+      <polygon fill="#ffe600" points="100.0,3.0 115.5,42.0 143.5,24.7 142.4,57.6 184.0,51.5 158.0,84.5 187.0,100.0 158.0,115.5 184.0,148.5 142.4,142.4 143.5,175.3 115.5,158.0 100.0,197.0 84.5,158.0 56.5,175.3 57.6,142.4 16.0,148.5 42.0,115.5 13.0,100.0 42.0,84.5 16.0,51.5 57.6,57.6 56.5,24.7 84.5,42.0"/>
+    </svg>
+    <img class="owl" src="img/owl.webp" alt="亂毛想想鷹館長抱著一本大書" />
+    <div class="host-tag">主持人 <b>亂毛想想鷹館長</b> 緊急徵聲優！</div>
+  </div>
+
+  <div class="crew">
+    <figure><img src="img/deer.webp" alt="歪眼斑斑鹿拿著放大鏡和地圖" /><figcaption>歪眼斑斑鹿</figcaption></figure>
+    <figure><img src="img/crab.webp" alt="多螯蟹軍師舉著螯" /><figcaption>多螯蟹軍師</figcaption></figure>
+    <figure><img src="img/abuo.webp" alt="吹歪風阿撥拿著大聲公和月琴" /><figcaption>吹歪風阿撥</figcaption></figure>
+    <figure><img src="img/chacha.webp" alt="八字眉茶茶拿著掃把和「噓！」牌子" /><figcaption>八字眉茶茶</figcaption></figure>
+  </div>
+
+  <p class="who-line"><b>學生、老師、小志工</b>都可以參加！<br />一個人還可以試配好幾隻</p>
+
+  <div class="cta-row">
+    <a class="btn btn-main" href="https://forms.gle/EP9xD2dxC6LkHCSS7" target="_blank" rel="noopener">🎙️ 上傳錄音</a>
+  </div>
+  <p class="deadline">⏰ <b>12/25（五）前</b>交件</p>
+  <p class="countdown" id="countdown" aria-live="polite"></p>
+</header>
+
+<main class="wrap">
+
+  <section id="video" aria-labelledby="video-title">
+    <h2 class="sec-title" id="video-title">🎬 先看館長怎麼說</h2>
+    <p class="sec-sub">只要 40 秒，館長親自告訴你為什麼要徵聲優、怎麼參加。點播放鍵開始，記得開聲音喔！</p>
+    <figure class="video-box">
+      <div class="video-frame">
+        <video controls playsinline preload="metadata" poster="video-poster.jpg"
+               aria-label="館員天團徵聲優宣傳影片：想想鷹館長主持，介紹四位館員與參加步驟">
+          <source src="promo.mp4" type="video/mp4" />
+          你的瀏覽器不支援影片播放，請往下看參加步驟，一樣可以報名！
+        </video>
+      </div>
+      <figcaption>影片最後有上傳 QR code；也可以直接點這頁的<b>「上傳錄音」</b>按鈕交件。</figcaption>
+    </figure>
+  </section>
+
+  <section id="crew" aria-labelledby="crew-title">
+    <h2 class="sec-title" id="crew-title">四位館員，等你配音</h2>
+    <p class="sec-sub">先認識牠們，再想想你的聲音適合誰。把想試配的館員先圈起來，再往下進入牠的空間——不用只選一隻，通通都試也可以！</p>
+
+    <div class="cards">
+      <article class="card c-deer" data-name="歪眼斑斑鹿">
+        <span class="pic"><img src="img/deer.webp" alt="歪眼斑斑鹿" /></span>
+        <h3>🦌 歪眼斑斑鹿</h3>
+        <span class="role">找書導航員</span>
+        <p>熱血又有點迷糊的探險家，帶大家在書架之間找到想看的書。聲音要充滿衝勁，就算走錯路也不放棄！</p>
+        <button type="button" class="pick" aria-pressed="false">＋ 我想配這隻</button><a class="script-link" href="#script" data-script-link="deer">🎭 進入牠的空間 →</a>
+      </article>
+
+      <article class="card c-crab" data-name="多螯蟹軍師">
+        <span class="pic"><img src="img/crab.webp" alt="多螯蟹軍師" /></span>
+        <h3>🦀 多螯蟹軍師</h3>
+        <span class="role">閱讀鷹架師</span>
+        <p>細心、愛碎碎念，還有一點點緊張，負責幫大家把書讀懂、整理好。聲音要認真又囉嗦得可愛。</p>
+        <button type="button" class="pick" aria-pressed="false">＋ 我想配這隻</button><a class="script-link" href="#script" data-script-link="crab">🎭 進入牠的空間 →</a>
+      </article>
+
+      <article class="card c-abuo" data-name="吹歪風阿撥">
+        <span class="pic"><img src="img/abuo.webp" alt="吹歪風阿撥" /></span>
+        <h3>🌬️ 吹歪風阿撥</h3>
+        <span class="role">選書情報員</span>
+        <p>誇張又熱情，講話像在廣播，專門報給你知道哪本書必看。聲音要放得開，越有戲越好！</p>
+        <button type="button" class="pick" aria-pressed="false">＋ 我想配這隻</button><a class="script-link" href="#script" data-script-link="abuo">🎭 進入牠的空間 →</a>
+      </article>
+
+      <article class="card c-chacha" data-name="八字眉茶茶">
+        <span class="pic"><img src="img/chacha.webp" alt="八字眉茶茶" /></span>
+        <h3>🍵 八字眉茶茶</h3>
+        <span class="role">館內小管家</span>
+        <p>認真、有點委屈、超級愛操心，守護著圖書館的大小事。聲音要輕聲提醒，又藏著滿滿的擔心。</p>
+        <button type="button" class="pick" aria-pressed="false">＋ 我想配這隻</button><a class="script-link" href="#script" data-script-link="chacha">🎭 進入牠的空間 →</a>
+      </article>
+    </div>
+
+    <p class="pick-summary" id="pickSummary">還沒選嗎？點上面任何一張卡片，先把想試配的館員圈起來，再往下進入牠的空間練習、到圖書館登記。</p>
+  </section>
+
+  <section id="script" aria-labelledby="script-title">
+    <h2 class="sec-title" id="script-title">🎭 進入館員的空間</h2>
+    <p class="sec-sub">點一位館員，進到牠的舞台裡。一句台詞、一個場景，牠演給你看，你跟著唸；唸完一場，自己點「下一句」，跟著你的錄音節奏走。</p>
+
+    <div class="script-tabs" aria-label="選擇想試配的館員，進入牠的空間">
+      <button type="button" class="script-tab tab-deer" data-enter="deer" aria-haspopup="dialog">
+        <img src="img/deer.webp" alt="" />
+        <span class="tab-name">🦌 歪眼斑斑鹿</span>
+        <span class="tab-role">找書導航員・圖書館門口見</span>
+        <span class="tab-enter">進入牠的空間 →</span>
+      </button>
+      <button type="button" class="script-tab tab-crab" data-enter="crab" aria-haspopup="dialog">
+        <img src="img/crab.webp" alt="" />
+        <span class="tab-name">🦀 多螯蟹軍師</span>
+        <span class="tab-role">閱讀鷹架師・在桌前等你</span>
+        <span class="tab-enter">進入牠的空間 →</span>
+      </button>
+      <button type="button" class="script-tab tab-abuo" data-enter="abuo" aria-haspopup="dialog">
+        <img src="img/abuo.webp" alt="" />
+        <span class="tab-name">🌬️ 吹歪風阿撥</span>
+        <span class="tab-role">選書情報員・落山風吹來了</span>
+        <span class="tab-enter">進入牠的空間 →</span>
+      </button>
+      <button type="button" class="script-tab tab-chacha" data-enter="chacha" aria-haspopup="dialog">
+        <img src="img/chacha.webp" alt="" />
+        <span class="tab-name">🍵 八字眉茶茶</span>
+        <span class="tab-role">館內小管家・小聲一點喔</span>
+        <span class="tab-enter">進入牠的空間 →</span>
+      </button>
+    </div>
+
+    <p class="script-note">每隻館員有 <b>三個場景</b>，一次錄完。想試配多隻沒問題，<b>換一隻、再進一次牠的空間</b>就好；三場唸完，舞台裡就能直接上傳錄音。</p>
+  </section>
+
+  <section id="steps" aria-labelledby="steps-title">
+    <h2 class="sec-title" id="steps-title">參加只要 4 步</h2>
+    <p class="sec-sub">不用專業設備，手機錄音就可以。</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <div>
+          <h3>到圖書館登記</h3>
+          <p><span class="when">12/14（一）起</span>，下課到圖書館登記，選你想配的館員。想配幾隻就登記幾隻！</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div>
+          <h3>領試音台詞卡</h3>
+          <p>登記後領一張該館員的試音台詞卡；回家也可以打開這個網站，點館員「進入牠的空間」，看著場景一句一句練習。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <div>
+          <h3>在家用手機錄音</h3>
+          <p>找個安靜的地方，先自我介紹，再照三個場景的順序一次錄完。可以多錄幾次，選最滿意的那一版。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <div>
+          <h3>上傳錄音交件</h3>
+          <p><span class="when">12/25（五）前</span>點下面的按鈕上傳錄音；上傳不順利，也可以帶來學校放給老師聽。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="tips-title">
+    <h2 class="sec-title" id="tips-title">錄音小提醒</h2>
+    <p class="sec-sub">三個小訣竅，讓你的聲音清楚又好聽。</p>
+    <div class="tips">
+      <div class="tip">
+        <div class="ico" aria-hidden="true">🤫</div>
+        <h3>找安靜的地方</h3>
+        <p>關掉電視和電風扇，避開吵雜的背景聲，聲音才會乾淨。</p>
+      </div>
+      <div class="tip">
+        <div class="ico" aria-hidden="true">✊</div>
+        <h3>手機離嘴一個拳頭</h3>
+        <p>太近會噴麥、太遠會聽不清楚，約一個拳頭的距離剛剛好。</p>
+      </div>
+      <div class="tip">
+        <div class="ico" aria-hidden="true">🎧</div>
+        <h3>錄完先自己聽一次</h3>
+        <p>確認每一句都聽得清楚，再上傳。不滿意就重錄，沒關係！</p>
+      </div>
+    </div>
+    <p class="encourage">聲音有特色，比聲音「好聽」更重要。<br />館員天團本來就醜萌，聲優也歡迎有個性！</p>
+  </section>
+
+  <section id="upload" aria-labelledby="upload-title">
+    <div class="upload">
+      <h2 id="upload-title">🎙️ 錄好了？上傳交件！</h2>
+      <p>點下面的按鈕，開啟上傳表單，把你的錄音檔案送出去，就完成參賽了。</p>
+      <a class="btn-upload" href="https://forms.gle/EP9xD2dxC6LkHCSS7" target="_blank" rel="noopener">上傳錄音 →</a>
+      <p class="account-warn">🔐 上傳前記得先用<b>學校 Google 帳號</b>登入，用自己的私人帳號可能會打不開表單喔！</p>
+      <p class="alt">上傳一直失敗嗎？別擔心——把錄音帶來學校，直接放給老師聽，一樣算交件。</p>
+      <div class="dates">
+        <div>⏰ 交件截止 <b>12/25（五）前</b></div>
+        <div>🌟 入選公布 <b>12/31（四）前</b></div>
+      </div>
+      <p class="alt">入選者的名字會出現在節目片尾：「配音：班級 姓名」✨</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq-title">
+    <h2 class="sec-title" id="faq-title">常見問題</h2>
+    <p class="sec-sub">還有疑問？先看看這裡。</p>
+    <div class="faq">
+      <details>
+        <summary>我可以試配不只一隻嗎？</summary>
+        <div class="a">可以！一個人可以試配好幾隻，不用只選一隻。登記時把想配的館員都告訴老師，領各自的台詞卡，分別錄音上傳就好。</div>
+      </details>
+      <details>
+        <summary>老師和小志工也可以參加嗎？</summary>
+        <div class="a">可以，學生、老師、圖書館小志工都可以參加。老師們也一起來配音，說不定你配的就是最受歡迎的那一隻！</div>
+      </details>
+      <details>
+        <summary>錄音一直上傳不上去，怎麼辦？</summary>
+        <div class="a">先確認你是用學校 Google 帳號登入。如果還是交不上去，把錄音帶來學校，直接放給老師聽就可以，不會因此失去資格。</div>
+      </details>
+      <details>
+        <summary>一定要用學校帳號嗎？</summary>
+        <div class="a">是的，上傳表單需要用學校 Google 帳號登入才能開啟。如果在家裡登不進去，先把錄音存好，到學校再上傳，或帶來放給老師聽。</div>
+      </details>
+      <details>
+        <summary>需要很好的錄音設備嗎？</summary>
+        <div class="a">不用！手機錄音就可以。找安靜的地方、手機離嘴巴約一個拳頭、錄完自己先聽一次確認清楚，這樣就很棒了。</div>
+      </details>
+      <details>
+        <summary>入選之後會怎樣？</summary>
+        <div class="a">你的聲音會成為館員的正式配音，出現在節目裡，名字也會登上片尾「配音：班級 姓名」。入選名單在 12/31（四）前公布。</div>
+      </details>
+    </div>
+  </section>
+
+  <section aria-labelledby="poster-title">
+    <h2 class="sec-title" id="poster-title">活動海報</h2>
+    <p class="sec-sub">點海報可以放大看清楚。</p>
+    <figure class="poster-box">
+      <a href="poster.jpg" target="_blank" rel="noopener">
+        <img src="poster.jpg" alt="館員天團徵聲優活動海報，含參加步驟與上傳 QR code" loading="lazy" />
+      </a>
+      <figcaption>滿州國中圖書館「館員天團徵聲優」海報</figcaption>
+    </figure>
+  </section>
+
+</main>
+
+<div class="stage-overlay" id="stageOverlay" role="dialog" aria-modal="true" aria-labelledby="stageTitle" hidden>
+  <div class="stage-inner">
+    <div class="stage-topbar">
+      <button type="button" class="stage-exit" id="stageExit">← 回選角</button>
+      <div class="stage-progress" aria-live="polite">
+        <div class="stage-dots" id="stageDots" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="stage-progress-text" id="stageProgressText">準備錄音</div>
+      </div>
+      <div class="stage-top-spacer" aria-hidden="true"></div>
+    </div>
+
+    <div class="stage-head">
+      <span class="stage-scene-no" id="stageSceneNo">準備好了嗎？</span>
+      <h3 id="stageTitle">館員的空間</h3>
+    </div>
+    <p class="stage-emotion" id="stageEmotion"></p>
+
+    <div class="stage-visual" id="stageVisual">
+      <div class="stage-deco" id="stageDeco" aria-hidden="true"></div>
+      <span class="stage-name-tag" id="stageNameTag"></span>
+      <div class="stage-actor" id="stageActor"><img id="stageImg" src="img/deer.webp" alt="" /></div>
+    </div>
+
+    <div class="stage-body" id="stageBody"></div>
+
+    <div class="stage-controls">
+      <button type="button" class="stage-btn stage-btn-prev" id="stagePrev">← 上一句</button>
+      <button type="button" class="stage-btn stage-btn-next" id="stageNext">開始錄音練習 ▶</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="big">滿州國中圖書館・醜萌館員天團</div>
+  <div>12/14（一）開始登記，12/25（五）前交件。<br />館長和四位館員，等你的聲音！</div>
+</footer>
+
+<div class="sticky-bar">
+  <div class="txt">館員天團徵聲優<small>12/25（五）前交件・用學校帳號上傳</small></div>
+  <a href="https://forms.gle/EP9xD2dxC6LkHCSS7" target="_blank" rel="noopener">🎙️ 上傳錄音</a>
+</div>
+
+<script>
+(function(){
+  // countdown to submission deadline (end of Dec 25, 2026, Taiwan time)
+  var el = document.getElementById('countdown');
+  var deadline = new Date('2026-12-25T23:59:59+08:00').getTime();
+  var start = new Date('2026-12-14T00:00:00+08:00').getTime();
+  function tick(){
+    var now = Date.now();
+    if (now > deadline) {
+      el.textContent = '交件時間已經截止，謝謝大家的聲音！';
+      return;
+    }
+    var days = Math.ceil((deadline - now) / 86400000);
+    if (now < start) {
+      var toStart = Math.ceil((start - now) / 86400000);
+      el.innerHTML = '12/14（一）開始登記，還有 <b>' + toStart + ' 天</b>，先想想你想配哪一隻！';
+    } else {
+      el.innerHTML = '距離交件截止還有 <b>' + days + ' 天</b>，錄好就上傳吧！';
+    }
+  }
+  tick();
+  setInterval(tick, 3600000);
+
+  // character picker (in-memory only)
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card[data-name]'));
+  var summary = document.getElementById('pickSummary');
+  function refresh(){
+    var picked = cards.filter(function(c){ return c.classList.contains('picked'); })
+                      .map(function(c){ return c.getAttribute('data-name'); });
+    if (!picked.length) {
+      summary.textContent = '還沒選嗎？點上面任何一張卡片，先把想試配的館員圈起來，再往下進入牠的空間練習、到圖書館登記。';
+    } else {
+      summary.innerHTML = '你想試配：<b>' + picked.join('、') + '</b>（共 ' + picked.length + ' 隻）<br />下課到圖書館登記時，記得告訴老師喔！';
+    }
+  }
+  cards.forEach(function(card){
+    var btn = card.querySelector('.pick');
+    btn.addEventListener('click', function(){
+      var on = card.classList.toggle('picked');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '✓ 就配這隻！' : '＋ 我想配這隻';
+      refresh();
+    });
+  });
+
+  // immersive stage: enter a character's space, one scene / one line at a time
+  var UPLOAD_URL = 'https://forms.gle/EP9xD2dxC6LkHCSS7';
+  var CHARACTERS = {
+    deer: {
+      name: '歪眼斑斑鹿', img: 'img/deer.webp', anim: 'anim-deer',
+      startBg: 'bg-start-deer', startDeco: ['🚪', '✨', '🌳', '🔍'],
+      scenes: [
+        { title: '圖書館門口，準備出發', emotion: '熱血出發，像探險隊長帶大家衝！',
+          bg: 'bg-deer-1', deco: ['🚪', '☀️', '🌳', '✨'],
+          line: '出發尋寶囉！今天我們要找的，是一本會自己躲起來的書。跟緊我，不要走丟喔！' },
+        { title: '書架前，攤開地圖', emotion: '認真找書，唸編號時慢慢看地圖，找到時超興奮！',
+          bg: 'bg-deer-2', deco: ['📚', '🗺️', '🔢', '📖'],
+          line: '等一下，000 到 999……我看看地圖。嗯，這一排是故事，那一排是自然。啊！在這裡，我找到了！' },
+        { title: '書不在架上，有點慌', emotion: '先有點慌，再打起精神，絕不放棄！',
+          bg: 'bg-deer-3', deco: ['🔍', '❓', '💪', '✨'],
+          line: '咦？書不在架上……是不是被別人借走了？沒關係，線索還在，我們再找一次，一定找得到！' }
+      ]
+    },
+    crab: {
+      name: '多螯蟹軍師', img: 'img/crab.webp', anim: 'anim-crab',
+      startBg: 'bg-start-crab', startDeco: ['📖', '✏️', '🗒️', '📌'],
+      scenes: [
+        { title: '桌前攤開書，急著提醒', emotion: '急著提醒大家，語速快一點、很認真！',
+          bg: 'bg-crab-1', deco: ['📖', '✏️', '❗', '📚'],
+          line: '等等等等！先畫重點！這一頁看起來很多字，可是真正重要的，只有這一句。' },
+        { title: '拿著便利貼，條理說明', emotion: '條理清楚，一點一點慢慢說明。',
+          bg: 'bg-crab-2', deco: ['🗒️', '📌', '1️⃣', '2️⃣'],
+          line: '你看，先把不懂的詞圈起來，再把重點整理成三點。第一、第二、第三……這樣就不會亂了。' },
+        { title: '筆記寫太多，緊張起來', emotion: '先緊張碎念，再深呼吸穩下來。',
+          bg: 'bg-crab-3', deco: ['📝', '💦', '🌿', '📄'],
+          line: '啊，筆記寫太多了，我的手停不下來……沒關係，慢慢來，一點一點整理就好。' }
+      ]
+    },
+    abuo: {
+      name: '吹歪風阿撥', img: 'img/abuo.webp', anim: 'anim-abuo',
+      startBg: 'bg-start-abuo', startDeco: ['📣', '🍃', '📚', '🎵'],
+      scenes: [
+        { title: '推著晨讀書車，大聲廣播', emotion: '大聲廣播，越熱情越有戲！',
+          bg: 'bg-abuo-1', deco: ['📚', '📣', '🛒', '✨'],
+          line: '必看！必看！圖書館新書到啦！這一本我先幫你留著，晚來就被借走囉！' },
+        { title: '落山風吹進圖書館', emotion: '像落山風一樣熱情，把故事吹給大家。',
+          bg: 'bg-abuo-2', deco: ['🍃', '📖', '🌬️', '🍂'], wind: true,
+          line: '落山風吹呀吹，把好看的故事都吹進滿州國中圖書館啦！今天，你想被哪一個故事吹到？' },
+        { title: '湊近小聲賣關子', emotion: '湊近小聲，神秘地賣關子。',
+          bg: 'bg-abuo-3', deco: ['🤫', '👀', '❓', '✨'],
+          line: '偷偷告訴你，這本書的結局，保證你猜不到。想知道嗎？自己來借回去看！' }
+      ]
+    },
+    chacha: {
+      name: '八字眉茶茶', img: 'img/chacha.webp', anim: 'anim-chacha',
+      startBg: 'bg-start-chacha', startDeco: ['🤫', '💤', '📚', '🍵'],
+      scenes: [
+        { title: '館內有人大聲說話，輕聲提醒', emotion: '輕聲提醒，溫柔又認真。',
+          bg: 'bg-chacha-1', deco: ['🤫', '💤', '📚', '🌙'],
+          line: '噓——書在睡覺。我們小聲一點，好嗎？它們被吵醒，就不說故事了。' },
+        { title: '站在借還書櫃檯，認真說明', emotion: '認真說明規則，像小管家一樣仔細。',
+          bg: 'bg-chacha-2', deco: ['📚', '🏠', '🔖', '✅'],
+          line: '借書要記得登記，還書要放回原來的位置。這樣下一位同學來找，書才找得到家。' },
+        { title: '看到書被亂放，委屈又操心', emotion: '委屈又操心，拜託大家愛護書。',
+          bg: 'bg-chacha-3', deco: ['📖', '💚', '🥺', '📚'],
+          line: '我不是愛生氣，我只是怕書受傷……拜託你們愛護它，它還要陪很多人讀書呢。' }
+      ]
+    }
+  };
+  var SCENE_NO = ['場景一', '場景二', '場景三'];
+  var DECO_POS = ['deco-a', 'deco-b', 'deco-c', 'deco-d'];
+
+  var overlay = document.getElementById('stageOverlay');
+  var visual = document.getElementById('stageVisual');
+  var decoBox = document.getElementById('stageDeco');
+  var actor = document.getElementById('stageActor');
+  var stageImg = document.getElementById('stageImg');
+  var nameTag = document.getElementById('stageNameTag');
+  var sceneNo = document.getElementById('stageSceneNo');
+  var stageTitle = document.getElementById('stageTitle');
+  var emotionEl = document.getElementById('stageEmotion');
+  var bodyEl = document.getElementById('stageBody');
+  var progressText = document.getElementById('stageProgressText');
+  var dots = Array.prototype.slice.call(document.querySelectorAll('#stageDots span'));
+  var prevBtn = document.getElementById('stagePrev');
+  var nextBtn = document.getElementById('stageNext');
+  var exitBtn = document.getElementById('stageExit');
+
+  var current = null;   // character key
+  var step = -1;        // -1 start, 0..2 scenes, 3 finish
+  var lastOpener = null;
+
+  function renderDeco(list, wind) {
+    var html = '';
+    (list || []).forEach(function (item, i) {
+      html += '<span class="' + DECO_POS[i % 4] + '">' + item + '</span>';
+    });
+    if (wind) {
+      html += '<span class="deco-wind wind-1">〰️〰️</span>' +
+              '<span class="deco-wind wind-2">〰️〰️〰️</span>' +
+              '<span class="deco-wind wind-3">〰️〰️</span>';
+    }
+    decoBox.innerHTML = html;
+  }
+
+  function restartActor() {
+    // replay the entrance animation on every scene change
+    actor.style.animation = 'none';
+    void actor.offsetWidth;
+    actor.style.animation = '';
+  }
+
+  function lineHTML(line) {
+    // reveal clause by clause, punctuation stays attached to its clause
+    var clauses = line.match(/[^，。！？、；：…]+[…，。！？、；：]*/g) || [line];
+    var spans = clauses.map(function (clause, i) {
+      var text = (i === 0 ? '「' : '') + clause + (i === clauses.length - 1 ? '」' : '');
+      return '<span class="ch" style="animation-delay:' + (i * 430) + 'ms">' + text + '</span>';
+    }).join('');
+    return '<div class="stage-line" role="text" aria-label="台詞：' + line + '">' +
+           '<span aria-hidden="true">' + spans + '</span></div>';
+  }
+
+  function render() {
+    var c = CHARACTERS[current];
+    nameTag.textContent = c.name;
+    stageImg.src = c.img;
+
+    dots.forEach(function (d, i) { d.classList.toggle('on', step >= i); });
+
+    if (step === -1) {
+      progressText.textContent = '準備錄音';
+      sceneNo.textContent = '歡迎來到牠的空間';
+      stageTitle.textContent = c.name + '的舞台';
+      emotionEl.textContent = '🎭 三個場景、三句台詞，牠演，你配音。';
+      visual.className = 'stage-visual ' + c.startBg;
+      renderDeco(c.startDeco, false);
+      stageImg.className = c.anim;
+      stageImg.alt = c.name + '在牠的舞台上等你配音';
+      bodyEl.innerHTML =
+        '<div class="stage-card">' +
+          '<h4>🎙️ 錄音這樣唸</h4>' +
+          '<p>先自我介紹，再照場景一 → 二 → 三，一次錄完：</p>' +
+          '<span class="intro-line">「我是（班級姓名），試配<b>' + c.name + '</b>。」</span>' +
+          '<p>每唸完一場，再自己點「下一句」，不用急，跟著你的節奏就好。<br />先按下手機的錄音鍵，再點下面的開始！</p>' +
+        '</div>';
+      prevBtn.hidden = true;
+      nextBtn.textContent = '開始錄音練習 ▶';
+    } else if (step >= 0 && step <= 2) {
+      var s = c.scenes[step];
+      progressText.textContent = '第 ' + (step + 1) + ' 場／共 3 場';
+      sceneNo.textContent = SCENE_NO[step];
+      stageTitle.textContent = s.title;
+      emotionEl.textContent = '🎭 情緒提示：' + s.emotion;
+      visual.className = 'stage-visual ' + s.bg;
+      renderDeco(s.deco, !!s.wind);
+      stageImg.className = c.anim;
+      stageImg.alt = c.name + '：' + s.title;
+      bodyEl.innerHTML = lineHTML(s.line);
+      prevBtn.hidden = false;
+      prevBtn.disabled = step === 0;
+      prevBtn.textContent = '← 上一句';
+      nextBtn.textContent = step < 2 ? '唸完了，下一句 →' : '唸完了，完成！→';
+    } else {
+      progressText.textContent = '三場完成！';
+      sceneNo.textContent = '🎉 完成';
+      stageTitle.textContent = c.name + '的三場都唸完了！';
+      emotionEl.textContent = '先把錄音存好、自己聽一次，滿意就上傳交件。';
+      visual.className = 'stage-visual bg-finish';
+      renderDeco(['🎉', '⭐', '🎙️', '✨'], false);
+      stageImg.className = 'anim-celebrate';
+      stageImg.alt = c.name + '開心地跳起來慶祝';
+      bodyEl.innerHTML =
+        '<div class="stage-card">' +
+          '<h4>🎧 上傳前看一下</h4>' +
+          '<ul>' +
+            '<li>找安靜的地方錄，關掉電視和電風扇。</li>' +
+            '<li>手機離嘴巴約一個拳頭，聲音最清楚。</li>' +
+            '<li>不要加配樂，聽你的聲音就好。</li>' +
+            '<li>可以重錄，挑最好的一版上傳。</li>' +
+          '</ul>' +
+          '<a class="btn-upload" href="' + UPLOAD_URL + '" target="_blank" rel="noopener">🎙️ 上傳錄音 →</a>' +
+          '<p class="account-note">🔐 上傳前記得先用<b>學校 Google 帳號</b>登入喔！<br />⏰ 12/25（五）前交件。</p>' +
+        '</div>';
+      prevBtn.hidden = false;
+      prevBtn.disabled = false;
+      prevBtn.textContent = '↺ 再練一次';
+      nextBtn.textContent = '換一隻試配 →';
+    }
+    restartActor();
+    overlay.scrollTop = 0;
+  }
+
+  function openStage(key, opener) {
+    if (!CHARACTERS[key]) return;
+    current = key;
+    step = -1;
+    lastOpener = opener || null;
+    overlay.hidden = false;
+    document.body.style.overflow = 'hidden';
+    render();
+    nextBtn.focus({ preventScroll: true });
+    overlay.scrollTop = 0;
+  }
+
+  function closeStage() {
+    overlay.hidden = true;
+    document.body.style.overflow = '';
+    if (lastOpener && lastOpener.focus) lastOpener.focus();
+  }
+
+  nextBtn.addEventListener('click', function () {
+    if (step === 3) { closeStage(); return; }  // 換一隻試配 → back to selection
+    step += 1;
+    render();
+  });
+  prevBtn.addEventListener('click', function () {
+    if (step === 3) { step = -1; render(); return; }  // 再練一次
+    if (step > 0) { step -= 1; render(); }
+  });
+  exitBtn.addEventListener('click', closeStage);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !overlay.hidden) closeStage();
+  });
+
+  Array.prototype.slice.call(document.querySelectorAll('[data-enter]')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      openStage(btn.getAttribute('data-enter'), btn);
+    });
+  });
+  // "進入牠的空間" links on the character cards open that stage directly
+  Array.prototype.slice.call(document.querySelectorAll('[data-script-link]')).forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      openStage(link.getAttribute('data-script-link'), link);
+    });
+  });
+})();
+</script>
+</body>
+</html>
