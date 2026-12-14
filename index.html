@@ -671,7 +671,7 @@
       </article>
     </div>
 
-    <p class="pick-summary" id="pickSummary">還沒選嗎？點上面任何一張卡片，先把想試配的館員圈起來，再往下進入牠的空間練習、到圖書館登記。</p>
+    <p class="pick-summary" id="pickSummary">還沒選嗎？點上面任何一張卡片，先把想試配的館員圈起來，再往下進入牠的空間練習、錄音。</p>
   </section>
 
   <section id="script" aria-labelledby="script-title">
@@ -709,35 +709,35 @@
   </section>
 
   <section id="steps" aria-labelledby="steps-title">
-    <h2 class="sec-title" id="steps-title">參加只要 4 步</h2>
+    <h2 class="sec-title" id="steps-title">參加只要 3 步</h2>
     <p class="sec-sub">不用專業設備，手機錄音就可以。</p>
     <div class="steps">
       <div class="step">
         <div class="num">1</div>
         <div>
-          <h3>到圖書館登記</h3>
-          <p><span class="when">12/14（一）起</span>，下課到圖書館登記，選你想配的館員。想配幾隻就登記幾隻！</p>
+          <h3>選館員、練台詞</h3>
+          <p><span class="when">12/14（一）起</span>，在這個網站選你想配的館員，點「進入牠的空間」，看著場景一句一句練習。想配幾隻都可以！</p>
         </div>
       </div>
       <div class="step">
         <div class="num">2</div>
         <div>
-          <h3>領試音台詞卡</h3>
-          <p>登記後領一張該館員的試音台詞卡；回家也可以打開這個網站，點館員「進入牠的空間」，看著場景一句一句練習。</p>
+          <h3>用手機錄音</h3>
+          <p>找個安靜的地方，先自我介紹，再照三個場景的順序一次錄完。可以多錄幾次，選最滿意的那一版。</p>
         </div>
       </div>
       <div class="step">
         <div class="num">3</div>
         <div>
-          <h3>在家用手機錄音</h3>
-          <p>找個安靜的地方，先自我介紹，再照三個場景的順序一次錄完。可以多錄幾次，選最滿意的那一版。</p>
+          <h3>上傳錄音交件</h3>
+          <p><span class="when">12/25（五）前</span>點下面的按鈕上傳錄音，要用<b>學校 Google 帳號</b>登入。</p>
         </div>
       </div>
       <div class="step">
-        <div class="num">4</div>
+        <div class="num">?</div>
         <div>
-          <h3>上傳錄音交件</h3>
-          <p><span class="when">12/25（五）前</span>點下面的按鈕上傳錄音；上傳不順利，也可以帶來學校放給老師聽。</p>
+          <h3>沒有手機、上傳不了？</h3>
+          <p>下課到<b>圖書館</b>找老師就可以，一樣能參加。</p>
         </div>
       </div>
     </div>
@@ -787,7 +787,7 @@
     <div class="faq">
       <details>
         <summary>我可以試配不只一隻嗎？</summary>
-        <div class="a">可以！一個人可以試配好幾隻，不用只選一隻。登記時把想配的館員都告訴老師，領各自的台詞卡，分別錄音上傳就好。</div>
+        <div class="a">可以！一個人可以試配好幾隻，不用只選一隻。每一隻進入牠的空間練習，分別錄音上傳就好。</div>
       </details>
       <details>
         <summary>老師和小志工也可以參加嗎？</summary>
@@ -859,7 +859,7 @@
 
 <footer>
   <div class="big">滿州國中圖書館・醜萌館員天團</div>
-  <div>12/14（一）開始登記，12/25（五）前交件。<br />館長和四位館員，等你的聲音！</div>
+  <div>12/14（一）開始報名，12/25（五）前交件。<br />館長和四位館員，等你的聲音！</div>
 </footer>
 
 <div class="sticky-bar">
@@ -882,7 +882,7 @@
     var days = Math.ceil((deadline - now) / 86400000);
     if (now < start) {
       var toStart = Math.ceil((start - now) / 86400000);
-      el.innerHTML = '12/14（一）開始登記，還有 <b>' + toStart + ' 天</b>，先想想你想配哪一隻！';
+      el.innerHTML = '12/14（一）開始報名，還有 <b>' + toStart + ' 天</b>，先想想你想配哪一隻！';
     } else {
       el.innerHTML = '距離交件截止還有 <b>' + days + ' 天</b>，錄好就上傳吧！';
     }
@@ -897,9 +897,9 @@
     var picked = cards.filter(function(c){ return c.classList.contains('picked'); })
                       .map(function(c){ return c.getAttribute('data-name'); });
     if (!picked.length) {
-      summary.textContent = '還沒選嗎？點上面任何一張卡片，先把想試配的館員圈起來，再往下進入牠的空間練習、到圖書館登記。';
+      summary.textContent = '還沒選嗎？點上面任何一張卡片，先把想試配的館員圈起來，再往下進入牠的空間練習、錄音。';
     } else {
-      summary.innerHTML = '你想試配：<b>' + picked.join('、') + '</b>（共 ' + picked.length + ' 隻）<br />下課到圖書館登記時，記得告訴老師喔！';
+      summary.innerHTML = '你想試配：<b>' + picked.join('、') + '</b>（共 ' + picked.length + ' 隻）<br />往下進入牠的空間，開始練習吧！';
     }
   }
   cards.forEach(function(card){
